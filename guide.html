@@ -31,6 +31,10 @@ aside{margin:4px 0 14px;padding:12px 16px;border-radius:10px;background:color-mi
 aside p{margin:0}
 .toc{columns:2;list-style:none;padding:0;margin:20px 0 0}
 .toc a{display:inline-block;padding:7px 0}
+dl{margin:0 0 14px}
+dt{font-weight:600;margin-top:12px}
+dd{margin:2px 0 0;color:var(--soft)}
+details .lead{margin:0 0 4px;font-size:15px}
 footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
 </style>
 </head>
@@ -43,7 +47,7 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:v
 <main>
 <h1>줄과 줄 사이,<br>내 눈에 맞게</h1>
 <p class="lead">필요한 것만 골라 보세요. 앱에서는 서재의 ‘행간 사용 안내’ 책으로도 읽을 수 있습니다.</p>
-<ul class="toc"><li><a href="#c0">시작하기</a></li><li><a href="#c1">책 가져오기</a></li><li><a href="#c2">내 눈에 맞게</a></li><li><a href="#c3">iPhone Duo에서</a></li><li><a href="#c4">문장 남기기</a></li><li><a href="#c5">독서 기록</a></li><li><a href="#c6">소리 내어 읽기</a></li><li><a href="#c7">서재 꾸미기</a></li><li><a href="#c8">손으로 하는 조작</a></li><li><a href="#c9">백업하기</a></li></ul>
+<ul class="toc"><li><a href="#c0">시작하기</a></li><li><a href="#c1">책 가져오기</a></li><li><a href="#c2">내 눈에 맞게</a></li><li><a href="#c3">iPhone Duo에서</a></li><li><a href="#c4">문장 남기기</a></li><li><a href="#c5">독서 기록</a></li><li><a href="#c6">소리 내어 읽기</a></li><li><a href="#c7">서재 꾸미기</a></li><li><a href="#c8">손으로 하는 조작</a></li><li><a href="#c9">백업하기</a></li><li><a href="#settings">읽기 설정 하나씩</a></li></ul>
 <h2 id="c0">시작하기</h2>
 <p>행간은 가지고 있는 책 파일을 편하게 읽고, 마음에 남은 문장을 모아 두는 앱입니다.</p>
 <ul><li><strong>다음 쪽</strong>: 화면을 왼쪽으로 밀거나 오른쪽 가장자리를 탭합니다.</li><li><strong>메뉴</strong>: 화면 가운데를 탭하면 나타나고, 다시 탭하면 사라집니다.</li><li><strong>밝기</strong>: 두 손가락을 함께 위아래로 쓸면 화면이 밝아지거나 어두워집니다.</li><li><strong>목차</strong>: 메뉴 위쪽의 목록 버튼을 누르면 원하는 항목으로 바로 갑니다.</li></ul>
@@ -70,13 +74,24 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:v
 <aside><p>PDF는 읽어 주지 않습니다.</p></aside>
 <h2 id="c7">서재 꾸미기</h2>
 <p>책마다 있는 <strong>점 세 개</strong> 버튼에서 이름을 바꾸거나 시리즈로 옮길 수 있습니다.</p>
-<ul><li>표지가 없는 책은 <strong>표지 색 변경</strong>에서 열 가지 색 중 하나를 고를 수 있습니다.</li><li>서재의 보기 방식과 표지 크기는 위쪽 버튼에서 바꿉니다.</li></ul>
+<ul><li>표지가 없는 책은 <strong>표지 색 변경</strong>에서 열 가지 색 중 하나를 고를 수 있습니다.</li><li>목록형과 서재형, 표지 크기는 <strong>보기</strong> 버튼에서 바꿉니다.</li><li><strong>겹친 네모</strong> 버튼으로 시리즈를 만들고, <strong>화살표</strong> 버튼으로 순서를 바꿉니다.</li><li>진행률 앞의 이름표는 파일 종류입니다. TXT는 노랑, EPUB은 연두, PDF는 분홍입니다.</li></ul>
 <h2 id="c8">손으로 하는 조작</h2>
 <p>외우지 않아도 됩니다. 앱에서는 설정의 <strong>조작 방법</strong>에서 언제든 볼 수 있습니다.</p>
-<ul><li><strong>가운데 탭</strong>: 메뉴를 열고 닫습니다.</li><li><strong>가장자리 탭, 옆으로 밀기</strong>: 쪽을 넘깁니다.</li><li><strong>두 손가락을 함께 위아래로</strong>: 밝기를 바꿉니다. 다른 앱으로 나가면 원래 밝기로 돌아갑니다.</li><li><strong>길게 누른 채 쓸기</strong>: 형광펜을 긋습니다.</li><li><strong>메뉴 막대를 길게 눌러 옮기기</strong>: 글을 가리지 않는 곳에 둡니다.</li><li><strong>PDF 벌리기와 두 번 탭</strong>: 확대하고, 처음 크기로 돌아갑니다.</li><li><strong>서재에서 책을 길게 눌러 옮기기</strong>: 순서를 바꾸거나, 다른 책 위에 놓아 시리즈로 묶습니다.</li></ul>
+<ul><li><strong>가운데 탭</strong>: 메뉴를 열고 닫습니다.</li><li><strong>가장자리 탭, 옆으로 밀기</strong>: 쪽을 넘깁니다.</li><li><strong>두 손가락을 함께 위아래로</strong>: 밝기를 바꿉니다. 이어서 스크롤할 때도 같습니다. 다른 앱으로 나가면 원래 밝기로 돌아갑니다.</li><li><strong>길게 누른 채 쓸기</strong>: 형광펜을 긋습니다.</li><li><strong>메뉴 막대를 길게 눌러 옮기기</strong>: 글을 가리지 않는 곳에 둡니다.</li><li><strong>PDF 벌리기와 두 번 탭</strong>: 확대하고, 처음 크기로 돌아갑니다. 메뉴의 배율을 탭하면 숫자로 맞출 수 있습니다.</li><li><strong>서재에서 책을 길게 눌러 옮기기</strong>: 순서를 바꾸거나, 다른 책 위에 놓아 시리즈로 묶습니다.</li></ul>
 <h2 id="c9">백업하기</h2>
 <p>책과 기록은 이 기기에만 저장됩니다. <strong>앱을 삭제하면 함께 지워집니다.</strong></p>
 <ul><li>설정의 <strong>iCloud Drive 백업 및 복원</strong>에서 책과 기록을 파일 하나로 저장합니다.</li><li>기기를 바꾸거나 앱을 삭제하기 전에 꼭 백업해 두세요.</li></ul>
+<h2 id="settings">읽기 설정 하나씩</h2>
+<p>책을 열고 화면 가운데를 탭한 뒤, 위쪽 맨 오른쪽 버튼을 누르면 나오는 항목입니다. 궁금한 것만 펼쳐 보세요. 바꾼 결과는 책에서 바로 보이니 편하게 눌러 봐도 됩니다.</p>
+<details><summary>테마와 종이</summary><p class="lead">모든 책과 화면에 함께 적용됩니다.</p><dl><dt>테마</dt><dd>종이와 글자의 색입니다. 흰색, 종이색, 연두, 회색, 검정, 짙은 녹색이 있습니다. <strong>자동</strong>은 기기가 라이트 모드일 때 흰색, 다크 모드일 때 회색을 씁니다.</dd><dt>종이 질감</dt><dd>화면에 옅은 종이 결을 입힙니다.</dd><dt>질감 농도</dt><dd>종이 결이 얼마나 보일지 정합니다. 거슬리면 낮추세요.</dd><dt>이 PDF는 원본 색 유지</dt><dd>어두운 테마에서도 이 PDF만 원래 색으로 봅니다. 사진이나 만화가 많은 책에 알맞습니다.</dd></dl></details>
+<details><summary>표시 불투명도</summary><p class="lead">글 위에 그어지는 표시의 진하기입니다.</p><dl><dt>형광펜</dt><dd>내가 그은 형광펜의 진하기입니다. 글자가 잘 안 보이면 낮추세요.</dd><dt>읽는 문장</dt><dd>소리 내어 읽을 때 따라가는 표시의 진하기입니다.</dd></dl></details>
+<details><summary>카메라</summary><p class="lead">닫은 iPhone Duo처럼 카메라가 화면 안에 있을 때만 보입니다.</p><dl><dt>카메라 피해서 글 배치</dt><dd>카메라 옆의 줄만 짧게 해서 글이 가려지지 않게 합니다. 끄면 글이 원래 너비로 나옵니다.</dd><dt>카메라 여백</dt><dd>글과 카메라 사이를 얼마나 띄울지 정합니다.</dd></dl></details>
+<details><summary>본문</summary><p class="lead">EPUB과 TXT에서 쓰며, 책마다 그리고 화면마다 따로 기억합니다.</p><dl><dt>글꼴</dt><dd>고운바탕은 종이책 같은 바탕체, IBM Plex Sans KR은 또렷한 고딕체입니다. <strong>시스템</strong>은 iPhone의 기본 글꼴입니다.</dd><dt>본문 굵기</dt><dd>글자가 가늘어 흐려 보일 때 올립니다.</dd><dt>글자 크기</dt><dd>글자의 크기입니다. 바꾸면 전체 쪽수도 달라집니다.</dd><dt>줄 간격</dt><dd>줄과 줄 사이, 곧 행간입니다. 넓히면 눈이 다음 줄을 찾기 쉽습니다.</dd><dt>문단 간격</dt><dd>문단이 바뀌는 곳을 얼마나 띄울지 정합니다.</dd><dt>좌우 여백</dt><dd>글 양옆의 빈 공간입니다. 넓히면 한 줄이 짧아집니다.</dd><dt>상하 여백</dt><dd>글 위아래의 빈 공간입니다.</dd><dt>상하 여백 함께 조절</dt><dd>끄면 위와 아래를 따로 맞출 수 있습니다.</dd></dl></details>
+<details><summary>EPUB 서식</summary><p class="lead">출판사가 정한 모양을 얼마나 따를지 고릅니다. EPUB에서만 보입니다.</p><dl><dt>원본</dt><dd>책이 정한 모양 그대로 봅니다.</dd><dt>사용자 설정</dt><dd>모든 항목을 내가 정한 값으로 봅니다.</dd><dt>혼합</dt><dd>항목마다 원본과 내 설정을 골라 씁니다. 처음에는 이 방식입니다. 항목 옆의 점 세 개에서 바꿉니다.</dd><dt>제목·강조문 굵기</dt><dd>제목과 굵은 글씨의 굵기입니다.</dd><dt>자간</dt><dd>글자와 글자 사이의 간격입니다.</dd><dt>첫 줄 들여쓰기</dt><dd>문단의 첫 줄을 몇 글자 들여 쓸지 정합니다.</dd><dt>문단 정렬</dt><dd><strong>왼쪽</strong>은 글자 간격이 고르고, <strong>양쪽</strong>은 오른쪽 끝이 가지런합니다.</dd><dt>원본 글자 색상 유지</dt><dd>책에 지정된 글자 색을 살립니다.</dd><dt>제목 디자인 유지</dt><dd>책이 꾸민 제목 모양을 살립니다.</dd><dt>원본 페이지 구분 유지</dt><dd>책이 정한 곳에서 새 쪽을 시작합니다.</dd><dt>전체 원본으로 보기</dt><dd>한 번에 모두 원본으로 돌립니다.</dd></dl></details>
+<details><summary>PDF 확대</summary><p class="lead">PDF에서만 보입니다.</p><dl><dt>너비 맞춤</dt><dd>쪽의 너비를 화면에 맞춥니다.</dd><dt>확대 시 상단 살리기</dt><dd>확대했을 때 위쪽이 덜 잘리게 합니다. 0%는 가운데 기준입니다.</dd><dt>상단 여백 자르기</dt><dd>쪽 위쪽의 빈 여백을 잘라 글을 크게 봅니다. 원본 파일은 바뀌지 않습니다.</dd><dt>안쪽 여백 자르기</dt><dd>두 쪽으로 볼 때 가운데 빈 공간을 줄입니다.</dd><dt>배율 및 페이지 위치 고정</dt><dd>쪽을 넘겨도 확대한 크기와 보던 자리를 그대로 둡니다.</dd></dl></details>
+<details><summary>넘기기와 스크롤</summary><dl><dt>가로 화면에서 두 쪽 보기</dt><dd>가로로 넓은 화면에서 종이책처럼 두 쪽을 나란히 놓습니다.</dd><dt>쪽 사이 여백</dt><dd>두 쪽 사이의 간격입니다.</dd><dt>이 책의 세로 연속 스크롤</dt><dd>쪽을 넘기는 대신 아래로 이어서 읽습니다. 책마다 정합니다.</dd><dt>스크롤 상단 여백</dt><dd>이어 읽을 때 화면 위쪽에 비워 둘 공간입니다.</dd><dt>스크롤 하단 여백</dt><dd>이어 읽을 때 화면 아래쪽에 비워 둘 공간입니다.</dd><dt>위아래 흐림 효과</dt><dd>이어 읽을 때 글이 화면 끝에서 부드럽게 사라집니다.</dd><dt>페이지 전환</dt><dd>쪽이 넘어가는 모습입니다. <strong>슬라이드</strong>, 종이처럼 말리는 <strong>페이지 넘김</strong>, <strong>서서히 나타남</strong>이 있습니다.</dd></dl></details>
+<details><summary>화면</summary><p class="lead">화면 크기마다 따로 기억하고, 모든 책에 적용됩니다.</p><dl><dt>화면 꺼짐 방지</dt><dd>읽는 동안 화면이 저절로 꺼지지 않게 합니다.</dd><dt>조작 바 위치 초기화</dt><dd>길게 눌러 옮긴 메뉴 막대를 처음 자리로 돌립니다.</dd><dt>독서 중 상태 표시줄 숨기기</dt><dd>읽는 동안 시각과 배터리 표시를 감춥니다. 메뉴를 열면 다시 보입니다.</dd><dt>독서 중 상태 표시줄 위치</dt><dd>닫은 iPhone Duo에서 상태 표시줄을 오른쪽이나 위쪽에 둡니다.</dd><dt>상태 표시줄 왼쪽에 제목</dt><dd>상태 표시줄을 위쪽에 두었을 때 책 제목을 함께 보여 줍니다.</dd><dt>시계</dt><dd>세로로 펼친 iPhone Duo에서 화면에 작은 시계를 띄웁니다. 진하기와 자리를 바꿀 수 있습니다.</dd></dl></details>
+<details><summary>하단 정보</summary><p class="lead">화면 맨 아래의 작은 글씨입니다. 필요한 것만 켜세요.</p><dl><dt>책 제목</dt><dd>지금 읽는 책의 이름입니다.</dd><dt>현재 챕터</dt><dd>지금 읽는 장의 제목입니다. 목차가 있는 책에서 보입니다.</dd><dt>독서 진행률</dt><dd>얼마나 읽었는지 백분율로 보여 줍니다.</dd><dt>페이지 수</dt><dd>지금 쪽과 전체 쪽수입니다. 글자 크기에 따라 달라집니다.</dd></dl></details>
 </main>
 <footer>행간 · 문의 <a href="mailto:ggandole@hanmail.net">ggandole@hanmail.net</a></footer>
 </div>
